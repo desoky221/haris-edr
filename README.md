@@ -1,6 +1,6 @@
 # Haris: a Small EDR (Endpoint Detection and Response)
 
-University project, Selected Topics in Information Security, by a team of four students. Haris (حارس) is Arabic for guard.
+A project by a team of four. Haris (حارس) is Arabic for guard.
 
 An agent watches the programs on a computer. When it finds a blocked program, it freezes it, saves the proof, kills it and cuts the computer off the network. The security team sees everything on a website. The main idea is the order: **save the proof before you kill.**
 
